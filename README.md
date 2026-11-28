@@ -1,4 +1,4 @@
-# Virasat — Family Financial Readiness
+# Virasat - Family Financial Readiness
 
 **Know what you own. Resolve the gaps. Prepare your family.**
 
